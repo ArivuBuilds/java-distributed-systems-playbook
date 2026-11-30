@@ -1,0 +1,13 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: microservices-gpu-pools
+  threads:
+    virtual:
+      enabled: true
+
+gpu-pools:
+  kv-cache-scale-up-threshold: 0.80
+  batch-max-queue-depth: 4
