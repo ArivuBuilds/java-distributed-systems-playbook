@@ -66,11 +66,10 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds(X)`](https://x.com/ArivuBuilds) |
 
 - [x] [**Day 01:** Monolithic AI Architectures (In-process ONNX Runtime & Semaphore bulkhead)](04-ai-system-design-series/01-monolithic-ai-onnx-runtime/)
 - [x] [**Day 02:** Client-Server and Model Gateways (vLLM, SGLang, TensorRT-LLM decoupling)](04-ai-system-design-series/02-client-server-model-gateway/)
-- [x] [**Day 03:** Layered RAG Architecture (Semantic chunking, Hybrid RRF, Cross-Encoder scale)]
-(04-ai-system-design-series/03-layered-rag-architecture/)
-- [ ] **Day 04:** MVC in AI Applications (Tool schemas, SSE streams, orchestrators)
-- [ ] **Day 05:** Microservices and GPU Pools (Heterogeneous node pools, KV-cache rate limits)
-- [ ] **Day 06:** Event-Driven AI Pipelines (Async Kafka/CDC embeddings and backpressure)
+- [x] [**Day 03:** Layered RAG Architecture (Semantic chunking, Hybrid RRF, Cross-Encoder scale)](04-ai-system-design-series/03-layered-rag-architecture/)
+- [x] [**Day 04:** MVC in AI Applications (Tool schemas, SSE streams, orchestrators)](04-ai-system-design-series/04-mvc-in-ai-applications/)
+- [x] [**Day 05:** Microservices and GPU Pools (Heterogeneous node pools, KV-cache rate limits)](04-ai-system-design-series/05-microservices-gpu-pools/)
+- [x] [**Day 06:** Event-Driven AI Pipelines (Async Kafka/CDC embeddings and backpressure)](04-ai-system-design-series/06-event-driven-ai-pipelines/)
 - [ ] **Day 07:** Serverless AI & Cold Starts (Warm GPU pools, weight streaming via Firecracker)
 - [ ] **Day 08:** Tool Use and Function Calling (Structured JSON schemas, timeout budgets)
 - [ ] **Day 09:** Self-Reflection and Agent Loops (Infinite-loop guardrails, FSM, deterministic halting)
