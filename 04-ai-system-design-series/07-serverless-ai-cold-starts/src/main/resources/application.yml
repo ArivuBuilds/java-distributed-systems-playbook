@@ -1,0 +1,15 @@
+server:
+  port: 8087
+
+spring:
+  application:
+    name: serverless-ai-cold-starts
+  threads:
+    virtual:
+      enabled: true
+
+ai:
+  serverless:
+    cold-start-penalty-ms: 2800
+    warm-idle-timeout-seconds: 300
+    min-warm-workers: 1
