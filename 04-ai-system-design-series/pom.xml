@@ -55,7 +55,7 @@
         <module>05-microservices-gpu-pools</module>
         <module>06-event-driven-ai-pipelines</module>
         <module>07-serverless-ai-cold-starts</module>
-        <!--<module>08-tool-use-function-calling</module>
-        <module>09-self-reflection-agent-loops</module>-->
+        <module>08-tool-use-function-calling</module>
+        <!--<module>09-self-reflection-agent-loops</module>-->
     </modules>
 </project>

@@ -1,0 +1,13 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: tool-use-function-calling
+  threads:
+    virtual:
+      enabled: true
+
+ai:
+  tools:
+    max-loop-steps: 4
