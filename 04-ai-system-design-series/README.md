@@ -14,7 +14,7 @@ Production-grade Java 21 + Spring Boot 3.3.x reference implementations covering 
 | **Day 06** | `06-event-driven-ai-pipelines` | Event-driven AI pipelines: async Kafka/CDC embeddings and backpressure | ✅ Published |
 | **Day 07** | `07-serverless-ai-cold-starts` | Serverless AI & cold starts: warm GPU pools and weight streaming via Firecracker | ✅ Published |
 | **Day 08** | `08-tool-use-function-calling` | Tool use and function calling: structured JSON schemas and timeout budgets | ✅ Published |
-| **Day 09** | `09-self-reflection-agent-loops` | Self-reflection and agent loops: infinite-loop guardrails, FSM, and deterministic halting | 📅 Scheduled (Daily Series) |
+| **Day 09** | `09-self-reflection-agent-loops` | Self-reflection and agent loops: infinite-loop guardrails, FSM, and deterministic halting | ✅ Published |
 
 ---
 

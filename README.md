@@ -70,9 +70,9 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds(X)`](https://x.com/ArivuBuilds) |
 - [x] [**Day 04:** MVC in AI Applications (Tool schemas, SSE streams, orchestrators)](04-ai-system-design-series/04-mvc-in-ai-applications/)
 - [x] [**Day 05:** Microservices and GPU Pools (Heterogeneous node pools, KV-cache rate limits)](04-ai-system-design-series/05-microservices-gpu-pools/)
 - [x] [**Day 06:** Event-Driven AI Pipelines (Async Kafka/CDC embeddings and backpressure)](04-ai-system-design-series/06-event-driven-ai-pipelines/)
-- [x] [**Day 07:** Serverless AI & Cold Starts (Warm GPU pools, weight streaming via Firecracker)](04-ai-system-design-series/07-serverless-ai-cold-startss/)
-- [ ] **Day 08:** Tool Use and Function Calling (Structured JSON schemas, timeout budgets)
-- [ ] **Day 09:** Self-Reflection and Agent Loops (Infinite-loop guardrails, FSM, deterministic halting)
+- [x] [**Day 07:** Serverless AI & Cold Starts (Warm GPU pools, weight streaming via Firecracker)](04-ai-system-design-series/07-serverless-ai-cold-starts/)
+- [x] [**Day 08:** Tool Use and Function Calling (Structured JSON schemas, timeout budgets)](04-ai-system-design-series/08-tool-use-function-calling/)
+- [x] [**Day 09:** Self-Reflection and Agent Loops (Infinite-loop guardrails, FSM, deterministic halting)](04-ai-system-design-series/09-self-reflection-agent-loops/)
 
 ---
 

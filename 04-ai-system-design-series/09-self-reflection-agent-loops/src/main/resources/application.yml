@@ -1,0 +1,14 @@
+server:
+  port: 8089
+
+spring:
+  application:
+    name: self-reflection-agent-loops
+  threads:
+    virtual:
+      enabled: true
+
+ai:
+  reflection:
+    quality-threshold: 0.85
+    max-iterations: 3
