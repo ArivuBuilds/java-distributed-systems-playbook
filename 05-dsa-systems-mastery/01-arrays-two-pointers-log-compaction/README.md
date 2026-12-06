@@ -19,3 +19,21 @@ flowchart LR
 
     style Compact fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
     style Discard fill:#fff3e0,stroke:#ef6c00,stroke-width:2px
+```
+
+---
+
+## Key Trade-offs
+
+| Dimension | In-Place Two-Pointer (`LogCompactor`) | New Collection / Stream Allocation |
+| :--- | :--- | :--- |
+| **Allocation & GC Churn** | `O(1)` extra space; zero new list/set allocations | Allocates temporary collections/iterators per pass |
+| **Mutation Semantics** | Mutates target array in place over `[0, writeIdx)` | Preserves original array non-destructively |
+| **Boundary Discipline** | Requires strict `[0, writeIdx)` length & tail handling | Returns a newly sized collection/array directly |
+
+---
+
+## Build & Run
+```bash
+mvn test -f 05-dsa-systems-mastery/01-arrays-two-pointers-log-compaction/pom.xml -Dnet.bytebuddy.experimental=true
+```
