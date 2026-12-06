@@ -12,7 +12,7 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds(X)`](https://x.com/ArivuBuilds) |
 - **[`02-microservices-patterns-series/`](02-microservices-patterns-series/)** — 12-Day Distributed Systems Architecture Series (Gateway, Discovery, Resilience4j, CQRS, Outbox CDC, Saga, Service Mesh, Strangler Fig)
 - **[`03-api-architecture-series/`](03-api-architecture-series/)** — 12-Day API Architecture and Protocols Series (REST, GraphQL, gRPC, WebSockets, Webhooks, SSE, Cursor Pagination, Redis Rate Limiting, Idempotency, JWT)
 - **[`04-ai-system-design-series/`](04-ai-system-design-series/)** — 9-Day AI System Design & LLM Infrastructure Series (ONNX, Model Gateways, Layered RAG, SSE, GPU Pools, Event Pipelines, Serverless, Tools, Agents)
-- **[`05-dsa-systems-mastery/`](05-dsa-systems-mastery/)** — 12-Pattern Systems DSA, mechanical sympathy, and zero-allocation engines
+- **[`05-dsa-systems-mastery/`](05-dsa-systems-mastery/)** — 15-Day Systems DSA, low-level buffers, state engines, and storage/probabilistic internals
 
 ---
 
@@ -62,7 +62,7 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds(X)`](https://x.com/ArivuBuilds) |
 
 ---
 
-## Module 4: AI System Design and LLM Infrastructure (1/9 Published)
+## Module 4: AI System Design and LLM Infrastructure (9/9 Completed)
 
 - [x] [**Day 01:** Monolithic AI Architectures (In-process ONNX Runtime & Semaphore bulkhead)](04-ai-system-design-series/01-monolithic-ai-onnx-runtime/)
 - [x] [**Day 02:** Client-Server and Model Gateways (vLLM, SGLang, TensorRT-LLM decoupling)](04-ai-system-design-series/02-client-server-model-gateway/)
@@ -76,20 +76,23 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds(X)`](https://x.com/ArivuBuilds) |
 
 ---
 
-## Module 5: DSA and Low-Level Systems Mastery
+## Module 5: DSA and Low-Level Systems Mastery (1/15 Completed)
 
-- [x] [**Pattern 01:** Arrays & Two Pointers (In-place log compaction & deduplication)](05-dsa-systems-mastery/01-arrays-and-two-pointers/)
-- [ ] **Pattern 02:** Two Pointers (Dynamic throughput buffer & container optimization)
-- [ ] **Pattern 03:** Sliding Window (Rate limiting windows & max telemetry metrics)
-- [ ] **Pattern 04:** Fast & Slow Pointers (State transition cycle detection)
-- [ ] **Pattern 05:** Monotonic Stacks & Queues (Sliding window max latency tracking)
-- [ ] **Pattern 06:** Binary Search (Keyset seek & boundary range partition lookups)
-- [ ] **Pattern 07:** Trees & Prefix Tries (API Gateway route prefix matching)
-- [ ] **Pattern 08:** Heaps & Priority Queues (Distributed K-way log merge & Top-K telemetry)
-- [ ] **Pattern 09:** Graphs & Topological Sort (Service boot & Saga rollback dependency DAGs)
-- [ ] **Pattern 10:** DP & State Machines (Token replenishment & transaction state models)
-- [ ] **Pattern 11:** Disjoint Set Union (DSU) (Split-brain & network partition detection)
-- [ ] **Pattern 12:** System Algorithmic Engines (LRU/LFU cache, Consistent Hash ring)
+- [x] [**Day 01:** Arrays & Two Pointers (In-place log compaction & deduplication)](05-dsa-systems-mastery/01-arrays-two-pointers-log-compaction/)
+- [ ] [**Day 02:** Two Pointers (Dynamic throughput buffer & container optimization)](05-dsa-systems-mastery/02-two-pointers-buffer-optimization/)
+- [ ] [**Day 03:** Sliding Window (Rate limiting windows & max telemetry metrics)](05-dsa-systems-mastery/03-sliding-window-rate-limiting/)
+- [ ] [**Day 04:** Fast & Slow Pointers (State transition cycle detection)](05-dsa-systems-mastery/04-fast-slow-pointer-cycle-detection/)
+- [ ] [**Day 05:** Monotonic Stacks & Queues (Sliding window max latency tracking)](05-dsa-systems-mastery/05-monotonic-deque-latency-tracking/)
+- [ ] [**Day 06:** Binary Search (Keyset seek & boundary range partition lookups)](05-dsa-systems-mastery/06-binary-search-keyset-partitions/)
+- [ ] [**Day 07:** Trees & Prefix Tries (API Gateway route prefix matching)](05-dsa-systems-mastery/07-prefix-trie-gateway-routing/)
+- [ ] [**Day 08:** Heaps & Priority Queues (Distributed K-way log merge & Top-K telemetry)](05-dsa-systems-mastery/08-heaps-kway-merge-topk/)
+- [ ] [**Day 09:** Graphs & Topological Sort (Service boot & Saga rollback dependency DAGs)](05-dsa-systems-mastery/09-topological-sort-dag-orchestration/)
+- [ ] [**Day 10:** DP & State Machines (Token replenishment & transaction state models)](05-dsa-systems-mastery/10-dp-state-machines-token-lifecycle/)
+- [ ] [**Day 11:** Disjoint Set Union (DSU) (Split-brain & network partition detection)](05-dsa-systems-mastery/11-dsu-network-partition-detection/)
+- [ ] [**Day 12:** System Algorithmic Engines (LRU/LFU cache, Consistent Hash ring)](05-dsa-systems-mastery/12-system-algorithmic-engines/)
+- [ ] [**Day 13:** Probabilistic Data Structures (Bloom filters & Count-Min Sketch cache penetration guards)](05-dsa-systems-mastery/13-probabilistic-cache-guards/)
+- [ ] [**Day 14:** Lock-Free Ring Buffers (Power-of-two bitmasking, sequence barriers & false-sharing avoidance)](05-dsa-systems-mastery/14-lock-free-ring-buffer/)
+- [ ] [**Day 15:** Storage Engine Indexing (LSM-Tree leveled compaction vs. B-Tree write/read amplification)](05-dsa-systems-mastery/15-storage-engine-indexing/)
 
 ---
 
@@ -99,3 +102,4 @@ To verify and compile the entire playbook:
 
 ```bash
 mvn clean test -Dnet.bytebuddy.experimental=true
+```
