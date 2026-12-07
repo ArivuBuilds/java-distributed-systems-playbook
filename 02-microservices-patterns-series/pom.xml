@@ -13,8 +13,8 @@
     </parent>
     <artifactId>02-microservices-patterns-series</artifactId>
     <packaging>pom</packaging>
-    <name>02 - Microservices Architecture Patterns Series</name>
-    <description>Enterprise patterns: Strangler Fig, API Gateway Routing, Service Extraction, and Dual-Write CDC</description>
+    <name>Module 02 :: Microservices Architecture Patterns</name>
+    <description>Enterprise distributed systems patterns: API Gateway, Strangler Fig, BFF, Circuit Breaker, Bulkhead, CQRS, Outbox CDC, and Saga</description>
 
     <properties>
         <java.version>21</java.version>

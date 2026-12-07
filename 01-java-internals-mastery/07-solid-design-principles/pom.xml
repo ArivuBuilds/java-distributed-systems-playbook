@@ -14,7 +14,7 @@
 
     <artifactId>07-solid-design-principles</artifactId>
     <packaging>jar</packaging>
-    <name>Day 07 :: 07 - SOLID Design Principles Mastery</name>
+    <name>Day 07 :: SOLID Design Principles Mastery</name>
     <description>Enterprise refactoring series contrasting procedural anti-patterns against clean SOLID architecture</description>
     <properties>
         <java.version>21</java.version>

@@ -14,7 +14,7 @@
 
     <artifactId>03-aqs-internals</artifactId>
     <packaging>jar</packaging>
-    <name>Day 03 :: 03 - AbstractQueuedSynchronizer Internals</name>
+    <name>Day 03 :: AbstractQueuedSynchronizer Internals</name>
     <description>Custom AQS synchronizer implementation, CLH FIFO wait-queues, and atomic CAS state loops</description>
     <properties>
         <java.version>21</java.version>

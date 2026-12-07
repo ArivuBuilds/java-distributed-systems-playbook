@@ -12,7 +12,7 @@
 
     <artifactId>04-lock-free-primitives</artifactId>
     <packaging>jar</packaging>
-    <name>Day 04 :: 04 - Lock-Free Primitives &amp; VarHandle</name>
+    <name>Day 04 :: Lock-Free Primitives &amp; VarHandle</name>
     <description>Non-blocking queue algorithms using Java 9+ VarHandle atomic compare-and-set operations</description>
     <properties>
         <junit.jupiter.version>5.10.2</junit.jupiter.version>

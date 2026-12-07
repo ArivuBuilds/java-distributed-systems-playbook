@@ -12,7 +12,7 @@
 
     <artifactId>06-java-evolution-8-to-27</artifactId>
     <packaging>jar</packaging>
-    <name>Day 06 :: 06 - Java Language &amp; JVM Evolution (Java 8 to 27)</name>
+    <name>Day 06 :: Java Language &amp; JVM Evolution (Java 8 to 27)</name>
     <description>LTS progression across Virtual Threads, Pattern Matching, Stream Gatherers, ScopedValue, and 64-bit Compact Headers</description>
     <properties>
         <java.version>27</java.version>

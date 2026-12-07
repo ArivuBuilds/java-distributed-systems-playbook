@@ -12,7 +12,7 @@
     </parent>
     <artifactId>02-locks-and-aqs</artifactId>
     <packaging>jar</packaging>
-    <name>Day 02 :: 02 - Explicit Locks &amp; Condition Queues</name>
+    <name>Day 02 :: Explicit Locks &amp; Condition Queues</name>
     <description>ReentrantLock fairness semantics, Condition wait-sets, and structured lock acquisition</description>
     <dependencies>
         <dependency>

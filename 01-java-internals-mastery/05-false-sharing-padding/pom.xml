@@ -8,7 +8,7 @@
     </parent>
     <artifactId>05-false-sharing-padding</artifactId>
     <packaging>jar</packaging>
-    <name>Day 05 :: 05 - False Sharing &amp; Cache-Line Padding</name>
+    <name>Day 05 :: False Sharing &amp; Cache-Line Padding</name>
     <description>L1/L2/L3 64-byte cache-line contention mitigation using manual padding and @Contended</description>
    <properties>
         <maven.compiler.release></maven.compiler.release>

@@ -12,7 +12,7 @@
     </parent>
     <artifactId>01-memory-model</artifactId>
     <packaging>jar</packaging>
-    <name>Day 01 :: 01 - Java Memory Model &amp; Visibility</name>
+    <name>Day 01 :: Java Memory Model &amp; Visibility</name>
     <description>JMM happens-before guarantees, volatile memory barriers, and instruction reordering prevention</description>
     <dependencies>
         <dependency>
