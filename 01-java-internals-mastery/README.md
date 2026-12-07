@@ -1,6 +1,6 @@
 # 01: Java Internals & OO Design Mastery
 
-A deep-dive technical track focused on JVM mechanical sympathy, the Java Memory Model, lock-free concurrency primitives, Project Loom virtual thread scheduling, and clean enterprise software architecture with Spring Boot.
+A deep-dive technical track focused on JVM mechanical sympathy, the Java Memory Model, lock-free concurrency primitives, Java 8 → 27 language & runtime evolution (Project Loom, Pattern Matching, `ScopedValue`, 64-bit Compact Object Headers), and clean enterprise software architecture with Spring Boot.
 
 ## Module Index & Delivery Status
 
@@ -11,7 +11,7 @@ A deep-dive technical track focused on JVM mechanical sympathy, the Java Memory 
 | `03-aqs-internals` | Custom synchronizer implementation, FIFO wait-queues, CAS loops | Published ✅ | Multi-Thread Stress Tests |
 | `04-lock-free-primitives` | Lock-free queue algorithms using Java 9+ `VarHandle` atomic CAS | Published ✅ | Multi-producer / Consumer Tests |
 | `05-false-sharing-padding` | L1/L2/L3 64-byte cache line contention, manual padding, and `@Contended` | Published ✅ | Cache-Line Contention Suite |
-| `06-virtual-threads-internals` | Project Loom carrier unmounting, monitor pinning risks, and AQS | Published ✅ | Pinning Diagnostics Suite |
+| `06-java-evolution-8-to-27` | Java 8 → 27 LTS progression: Virtual Threads, Pattern Matching, Stream Gatherers, `ScopedValue`, & 64-bit Compact Headers | Published ✅ | Era 1–4 Evolution Test Suite |
 | `07-solid-design-principles` | SOLID principles (`p01_overview`–`p07_capstone`) with `bad` vs. `good` implementations | Published ✅ | SOLID Design Test Suite |
 
 ## Deep Dive: 07 - SOLID Design Principles Series

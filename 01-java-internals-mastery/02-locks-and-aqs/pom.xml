@@ -4,17 +4,16 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
                              https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-
     <parent>
         <groupId>com.arivubuilds</groupId>
-        <artifactId>java-distributed-systems-playbook</artifactId>
+        <artifactId>01-java-internals-mastery</artifactId>
         <version>1.0.0-SNAPSHOT</version>
-        <relativePath>../../pom.xml</relativePath>
+        <relativePath>../pom.xml</relativePath>
     </parent>
-
     <artifactId>02-locks-and-aqs</artifactId>
     <packaging>jar</packaging>
-
+    <name>Day 02 :: 02 - Explicit Locks &amp; Condition Queues</name>
+    <description>ReentrantLock fairness semantics, Condition wait-sets, and structured lock acquisition</description>
     <dependencies>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

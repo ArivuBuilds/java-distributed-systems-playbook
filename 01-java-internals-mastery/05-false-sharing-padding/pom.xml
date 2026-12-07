@@ -7,22 +7,40 @@
         <version>1.0.0-SNAPSHOT</version>
     </parent>
     <artifactId>05-false-sharing-padding</artifactId>
-    <name>05 - False Sharing & Cache Line Padding</name>
+    <packaging>jar</packaging>
+    <name>Day 05 :: 05 - False Sharing &amp; Cache-Line Padding</name>
+    <description>L1/L2/L3 64-byte cache-line contention mitigation using manual padding and @Contended</description>
+   <properties>
+        <maven.compiler.release></maven.compiler.release>
+    </properties>
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.11.4</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
     <build>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artificbId>
-                <configuration>
-                    <moduleArgs>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration combine.self="override">
+                    <source>21</source>
+                    <target>21</target>
+                    <compilerArgs>
                         <arg>--add-exports</arg>
                         <arg>java.base/jdk.internal.vm.annotation=ALL-UNNAMED</arg>
-                    </moduleArgs>
+                    </compilerArgs>
                 </configuration>
             </plugin>
+
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.3.1</version>
                 <configuration>
                     <argLine>--add-exports java.base/jdk.internal.vm.annotation=ALL-UNNAMED -XX:-RestrictContended</argLine>
                 </configuration>
