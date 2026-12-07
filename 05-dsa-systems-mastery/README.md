@@ -7,7 +7,7 @@ Production-grade Java 21 + Spring Boot 3.3.x reference implementations covering 
 | Day | Module / Pattern | Core Architectural Focus | Status |
 | :--- | :--- | :--- | :--- |
 | **Day 01** | `01-arrays-two-pointers-log-compaction` | Arrays & two pointers: in-place log compaction & deduplication | ✅ Published |
-| **Day 02** | `02-two-pointers-buffer-optimization` | Two pointers: dynamic throughput buffer & container optimization | ⏳ Planned |
+| **Day 02** | `02-two-pointers-buffer-optimization` | Two pointers: dynamic throughput buffer & container optimization | ✅ Published |
 | **Day 03** | `03-sliding-window-rate-limiting` | Sliding window: rate limiting windows & max telemetry metrics | ⏳ Planned |
 | **Day 04** | `04-fast-slow-pointer-cycle-detection` | Fast & slow pointers: state transition cycle detection | ⏳ Planned |
 | **Day 05** | `05-monotonic-deque-latency-tracking` | Monotonic stacks & queues: sliding window max latency tracking | ⏳ Planned |

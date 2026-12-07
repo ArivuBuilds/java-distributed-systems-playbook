@@ -48,7 +48,7 @@
     <modules>
         <module>01-arrays-two-pointers-log-compaction</module>
         <module>02-two-pointers-buffer-optimization</module>
-        <module>03-sliding-window-rate-limiting</module>
+        <!--<module>03-sliding-window-rate-limiting</module>
         <module>04-fast-slow-pointer-cycle-detection</module>
         <module>05-monotonic-deque-latency-tracking</module>
         <module>06-binary-search-keyset-partitions</module>
@@ -60,6 +60,6 @@
         <module>12-system-algorithmic-engines</module>
         <module>13-probabilistic-cache-guards</module>
         <module>14-lock-free-ring-buffer</module>
-        <module>15-storage-engine-indexing</module>
+        <module>15-storage-engine-indexing</module>-->
     </modules>
 </project>
