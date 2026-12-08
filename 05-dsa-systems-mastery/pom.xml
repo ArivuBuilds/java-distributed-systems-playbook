@@ -9,8 +9,8 @@
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>Module 5 :: DSA &amp; Low-Level Systems Mastery (Days 01-15)</name>
-
+   <name>Module 05 :: DSA &amp; Low-Level Systems Mastery</name>
+   <description>Mechanical-sympathy algorithms and data structures for high-throughput backends: Log Compaction, Ring Buffers, Lock-Free Queues, and Indexing</description>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>21</maven.compiler.release>
@@ -48,8 +48,8 @@
     <modules>
         <module>01-arrays-two-pointers-log-compaction</module>
         <module>02-two-pointers-buffer-optimization</module>
-        <!--<module>03-sliding-window-rate-limiting</module>
-        <module>04-fast-slow-pointer-cycle-detection</module>
+        <module>03-sliding-window-rate-limiting</module>
+        <!--<module>04-fast-slow-pointer-cycle-detection</module>
         <module>05-monotonic-deque-latency-tracking</module>
         <module>06-binary-search-keyset-partitions</module>
         <module>07-prefix-trie-gateway-routing</module>
