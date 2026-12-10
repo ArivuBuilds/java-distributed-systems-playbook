@@ -81,8 +81,8 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds (X)`](https://x.com/ArivuBuilds) 
 - [x] [**Day 01:** Arrays & Two Pointers (Log Compaction)](05-dsa-systems-mastery/01-arrays-two-pointers-log-compaction/) — In-place log compaction & deduplication
 - [x] [**Day 02:** Two Pointers (Dynamic Throughput Buffer)](05-dsa-systems-mastery/02-two-pointers-buffer-optimization/) — Dynamic throughput buffer & container optimization
 - [x] [**Day 03:** Sliding Window (Rate Limiting Windows)](05-dsa-systems-mastery/03-sliding-window-rate-limiting/) — Rate limiting windows & max telemetry metrics
-- [ ] [**Day 04:** Fast & Slow Pointers (Cycle Detection)](05-dsa-systems-mastery/04-fast-slow-pointer-cycle-detection/) — State transition cycle detection
-- [ ] [**Day 05:** Monotonic Stacks & Queues (Latency Tracking)](05-dsa-systems-mastery/05-monotonic-deque-latency-tracking/) — Sliding window max latency tracking
+- [x] [**Day 04:** Fast & Slow Pointers (Cycle Detection)](05-dsa-systems-mastery/04-fast-slow-pointer-cycle-detection/) — State transition cycle detection
+- [x] [**Day 05:** Monotonic Stacks & Queues (Latency Tracking)](05-dsa-systems-mastery/05-monotonic-deque-latency-tracking/) — Sliding window max latency tracking
 - [ ] [**Day 06:** Binary Search (Keyset Partitions)](05-dsa-systems-mastery/06-binary-search-keyset-partitions/) — Keyset seek & boundary range partition lookups
 - [ ] [**Day 07:** Trees & Prefix Tries (Gateway Routing)](05-dsa-systems-mastery/07-prefix-trie-gateway-routing/) — API Gateway route prefix matching
 - [ ] [**Day 08:** Heaps & Priority Queues (K-Way Log Merge)](05-dsa-systems-mastery/08-heaps-kway-merge-topk/) — Distributed K-way log merge & Top-K telemetry

@@ -9,8 +9,8 @@ Production-grade Java 21 + Spring Boot 3.3.x reference implementations covering 
 | **Day 01** | `01-arrays-two-pointers-log-compaction` | Arrays & two pointers: in-place log compaction & deduplication | ✅ Published |
 | **Day 02** | `02-two-pointers-buffer-optimization` | Two pointers: dynamic throughput buffer & container optimization | ✅ Published |
 | **Day 03** | `03-sliding-window-rate-limiting` | Sliding window: rate limiting windows & max telemetry metrics | ✅ Published |
-| **Day 04** | `04-fast-slow-pointer-cycle-detection` | Fast & slow pointers: state transition cycle detection | ⏳ Planned |
-| **Day 05** | `05-monotonic-deque-latency-tracking` | Monotonic stacks & queues: sliding window max latency tracking | ⏳ Planned |
+| **Day 04** | `04-fast-slow-pointer-cycle-detection` | Fast & slow pointers: state transition cycle detection | ✅ Published |
+| **Day 05** | `05-monotonic-deque-latency-tracking` | Monotonic stacks & queues: sliding window max latency tracking | ✅ Published |
 | **Day 06** | `06-binary-search-keyset-partitions` | Binary search: keyset seek & boundary range partition lookups | ⏳ Planned |
 | **Day 07** | `07-prefix-trie-gateway-routing` | Trees & prefix tries: API Gateway route prefix matching | ⏳ Planned |
 | **Day 08** | `08-heaps-kway-merge-topk` | Heaps & priority queues: distributed K-way log merge & Top-K telemetry | ⏳ Planned |
