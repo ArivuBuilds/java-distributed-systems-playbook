@@ -11,7 +11,7 @@ Production-grade Java 21 + Spring Boot 3.3.x reference implementations covering 
 | **Day 03** | `03-sliding-window-rate-limiting` | Sliding window: rate limiting windows & max telemetry metrics | ✅ Published |
 | **Day 04** | `04-fast-slow-pointer-cycle-detection` | Fast & slow pointers: state transition cycle detection | ✅ Published |
 | **Day 05** | `05-monotonic-deque-latency-tracking` | Monotonic stacks & queues: sliding window max latency tracking | ✅ Published |
-| **Day 06** | `06-binary-search-keyset-partitions` | Binary search: keyset seek & boundary range partition lookups | ⏳ Planned |
+| **Day 06** | `06-binary-search-keyset-partitions` | Binary search: keyset seek & boundary range partition lookups | ✅ Published |
 | **Day 07** | `07-prefix-trie-gateway-routing` | Trees & prefix tries: API Gateway route prefix matching | ⏳ Planned |
 | **Day 08** | `08-heaps-kway-merge-topk` | Heaps & priority queues: distributed K-way log merge & Top-K telemetry | ⏳ Planned |
 | **Day 09** | `09-topological-sort-dag-orchestration` | Graphs & topological sort: service boot & Saga rollback dependency DAGs | ⏳ Planned |
