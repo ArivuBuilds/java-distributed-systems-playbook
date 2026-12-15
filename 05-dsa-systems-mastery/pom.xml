@@ -52,8 +52,8 @@
         <module>04-fast-slow-pointer-cycle-detection</module>
         <module>05-monotonic-deque-latency-tracking</module>
         <module>06-binary-search-keyset-partitions</module>
-        <!--<module>07-prefix-trie-gateway-routing</module>
-        <module>08-heaps-kway-merge-topk</module>
+        <module>07-prefix-trie-gateway-routing</module>
+        <!--<module>08-heaps-kway-merge-topk</module>
         <module>09-topological-sort-dag-orchestration</module>
         <module>10-dp-state-machines-token-lifecycle</module>
         <module>11-dsu-network-partition-detection</module>
