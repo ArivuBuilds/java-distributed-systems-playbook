@@ -1,0 +1,55 @@
+package com.arivubuilds.dsa;
+
+import org.junit.jupiter.api.Test;
+
+import java.util.List;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+class HeapStreamEngineTest {
+
+    @Test
+    void mergesStreamsDeterministicallyWithTieBreaking() {
+        var s0 = List.of(
+                new HeapStreamEngine.LogEntry(100L, 0, 1L, "a"),
+                new HeapStreamEngine.LogEntry(300L, 0, 2L, "c")
+        );
+        var s1 = List.of(
+                new HeapStreamEngine.LogEntry(100L, 1, 1L, "b"),
+                new HeapStreamEngine.LogEntry(200L, 1, 2L, "d")
+        );
+        var s2 = List.of();
+
+        List<HeapStreamEngine.LogEntry> merged = HeapStreamEngine.mergeSortedStreams(List.of(s0, s1, s2));
+
+        assertEquals(4, merged.size());
+        assertEquals("a", merged.get(0).payload());
+        assertEquals("b", merged.get(1).payload());
+        assertEquals("d", merged.get(2).payload());
+        assertEquals("c", merged.get(3).payload());
+    }
+
+    @Test
+    void extractsTopKSamplesUsingBoundedMinHeap() {
+        var samples = List.of(
+                new HeapStreamEngine.TelemetrySample("p99-auth", 120L),
+                new HeapStreamEngine.TelemetrySample("p99-orders", 480L),
+                new HeapStreamEngine.TelemetrySample("p99-payments", 310L),
+                new HeapStreamEngine.TelemetrySample("p99-search", 95L),
+                new HeapStreamEngine.TelemetrySample("p99-ledger", 640L)
+        );
+
+        var top2 = HeapStreamEngine.topKSamples(samples, 2);
+
+        assertEquals(2, top2.size());
+        assertEquals("p99-ledger", top2.get(0).metricKey());
+        assertEquals(640L, top2.get(0).value());
+        assertEquals("p99-orders", top2.get(1).metricKey());
+        assertEquals(480L, top2.get(1).value());
+
+        assertTrue(HeapStreamEngine.topKSamples(samples, 0).isEmpty());
+        assertThrows(IllegalArgumentException.class, () -> HeapStreamEngine.topKSamples(samples, -1));
+    }
+}
