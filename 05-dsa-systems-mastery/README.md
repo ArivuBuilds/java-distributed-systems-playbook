@@ -14,7 +14,7 @@ Production-grade Java 21 + Spring Boot 3.3.x reference implementations covering 
 | **Day 06** | `06-binary-search-keyset-partitions` | Binary search: keyset seek & boundary range partition lookups | ✅ Published |
 | **Day 07** | `07-prefix-trie-gateway-routing` | Trees & prefix tries: API Gateway route prefix matching | ✅ Published |
 | **Day 08** | `08-heaps-kway-merge-topk` | Heaps & priority queues: distributed K-way log merge & Top-K telemetry | ✅ Published |
-| **Day 09** | `09-topological-sort-dag-orchestration` | Graphs & topological sort: service boot & Saga rollback dependency DAGs | ⏳ Planned |
+| **Day 09** | `09-topological-sort-dag-orchestration` | Graphs & topological sort: service boot & Saga rollback dependency DAGs | ✅ Published |
 | **Day 10** | `10-dp-state-machines` | DP & state machines: token replenishment & transaction state models | ⏳ Planned |
 | **Day 11** | `11-dsu-network-partitions` | Disjoint Set Union (DSU): split-brain & network partition detection | ⏳ Planned |
 | **Day 12** | `12-system-algorithmic-engines` | System algorithmic engines: LRU/LFU cache & consistent hash ring | ⏳ Planned |
