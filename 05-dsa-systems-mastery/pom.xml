@@ -56,8 +56,8 @@
         <module>08-heaps-kway-merge-topk</module>
         <module>09-topological-sort-dag-orchestration</module>
         <module>10-dp-state-machines-token-lifecycle</module>
-        <!--<module>11-dsu-network-partition-detection</module>
-        <module>12-system-algorithmic-engines</module>
+        <module>11-dsu-network-partition-detection</module>
+        <!--<module>12-system-algorithmic-engines</module>
         <module>13-probabilistic-cache-guards</module>
         <module>14-lock-free-ring-buffer</module>
         <module>15-storage-engine-indexing</module>-->
