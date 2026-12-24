@@ -60,6 +60,6 @@
         <module>12-system-algorithmic-engines</module>
         <module>13-probabilistic-cache-guards</module>
         <module>14-lock-free-ring-buffer</module>
-        <!--<module>15-storage-engine-indexing</module>-->
+        <module>15-storage-engine-indexing</module>
     </modules>
 </project>

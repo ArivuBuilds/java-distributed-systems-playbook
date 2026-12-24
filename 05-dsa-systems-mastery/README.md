@@ -20,7 +20,7 @@ Production-grade Java 21 + Spring Boot 3.3.x reference implementations covering 
 | **Day 12** | `12-system-algorithmic-engines` | System algorithmic engines: LRU/LFU cache & consistent hash ring | ✅Published |
 | **Day 13** | `13-probabilistic-bloom-count-min` | Probabilistic data structures: Bloom filters & Count-Min Sketch cache penetration guards | ✅Published |
 | **Day 14** | `14-lock-free-ring-buffers` | Lock-free ring buffers: power-of-two bitmasking, sequence barriers & false-sharing avoidance | ✅Published |
-| **Day 15** | `15-storage-lsm-btree-indexing` | Storage engine indexing: LSM-Tree leveled compaction vs. B-Tree write/read amplification | ⏳ Planned |
+| **Day 15** | `15-storage-lsm-btree-indexing` | Storage engine indexing: LSM-Tree leveled compaction vs. B-Tree write/read amplification | ✅Published |
 
 ---
 
