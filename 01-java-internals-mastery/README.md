@@ -4,15 +4,15 @@ A deep-dive technical track focused on JVM mechanical sympathy, the Java Memory 
 
 ## Module Index & Delivery Status
 
-| Submodule | Topic & Architecture Focus | Status | Test Coverage |
-| :--- | :--- | :--- | :--- |
-| `01-memory-model` | JMM, `volatile` memory barriers, instruction reordering, visibility | Published ✅ | Unit / JMM Tests |
-| `02-locks-and-aqs` | `ReentrantLock`, `Condition` queues, and AQS state manipulation | Published ✅ | Concurrency Tests |
-| `03-aqs-internals` | Custom synchronizer implementation, FIFO wait-queues, CAS loops | Published ✅ | Multi-Thread Stress Tests |
-| `04-lock-free-primitives` | Lock-free queue algorithms using Java 9+ `VarHandle` atomic CAS | Published ✅ | Multi-producer / Consumer Tests |
-| `05-false-sharing-padding` | L1/L2/L3 64-byte cache line contention, manual padding, and `@Contended` | Published ✅ | Cache-Line Contention Suite |
-| `06-java-evolution-8-to-27` | Java 8 → 27 LTS progression: Virtual Threads, Pattern Matching, Stream Gatherers, `ScopedValue`, & 64-bit Compact Headers | Published ✅ | Era 1–4 Evolution Test Suite |
-| `07-solid-design-principles` | SOLID principles (`p01_overview`–`p07_capstone`) with `bad` vs. `good` implementations | Published ✅ | SOLID Design Test Suite |
+| Submodule | Topic & Architecture Focus | Status| Test Coverage |
+| :--- | :--- | :---| :--- |
+| `01-memory-model` | JMM, `volatile` memory barriers, instruction reordering, visibility | ✅Published | Unit / JMM Tests |
+| `02-locks-and-aqs` | `ReentrantLock`, `Condition` queues, and AQS state manipulation | ✅Published| Concurrency Tests |
+| `03-aqs-internals` | Custom synchronizer implementation, FIFO wait-queues, CAS loops | ✅Published| Multi-Thread Stress Tests |
+| `04-lock-free-primitives` | Lock-free queue algorithms using Java 9+ `VarHandle` atomic CAS | ✅Published| Multi-producer / Consumer Tests |
+| `05-false-sharing-padding` | L1/L2/L3 64-byte cache line contention, manual padding, and `@Contended` | ✅Published| Cache-Line Contention Suite |
+| `06-java-evolution-8-to-27` | Java 8 → 27 LTS progression: Virtual Threads, Pattern Matching, Stream Gatherers, `ScopedValue`, & 64-bit Compact Headers | ✅Published| Era 1–4 Evolution Test Suite |
+| `07-solid-design-principles` | SOLID principles (`p01_overview`–`p07_capstone`) with `bad` vs. `good` implementations | ✅Published| SOLID Design Test Suite |
 
 ## Deep Dive: 07 - SOLID Design Principles Series
 
