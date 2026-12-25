@@ -83,16 +83,16 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds (X)`](https://x.com/ArivuBuilds) 
 - [x] [**Day 03:** Sliding Window (Rate Limiting Windows)](05-dsa-systems-mastery/03-sliding-window-rate-limiting/) — Rate limiting windows & max telemetry metrics
 - [x] [**Day 04:** Fast & Slow Pointers (Cycle Detection)](05-dsa-systems-mastery/04-fast-slow-pointer-cycle-detection/) — State transition cycle detection
 - [x] [**Day 05:** Monotonic Stacks & Queues (Latency Tracking)](05-dsa-systems-mastery/05-monotonic-deque-latency-tracking/) — Sliding window max latency tracking
-- [ ] [**Day 06:** Binary Search (Keyset Partitions)](05-dsa-systems-mastery/06-binary-search-keyset-partitions/) — Keyset seek & boundary range partition lookups
-- [ ] [**Day 07:** Trees & Prefix Tries (Gateway Routing)](05-dsa-systems-mastery/07-prefix-trie-gateway-routing/) — API Gateway route prefix matching
-- [ ] [**Day 08:** Heaps & Priority Queues (K-Way Log Merge)](05-dsa-systems-mastery/08-heaps-kway-merge-topk/) — Distributed K-way log merge & Top-K telemetry
-- [ ] [**Day 09:** Graphs & Topological Sort (DAG Orchestration)](05-dsa-systems-mastery/09-topological-sort-dag-orchestration/) — Service boot & Saga rollback dependency DAGs
-- [ ] [**Day 10:** DP & State Machines (Token Lifecycle)](05-dsa-systems-mastery/10-dp-state-machines-token-lifecycle/) — Token replenishment & transaction state models
-- [ ] [**Day 11:** Disjoint Set Union (Network Partitions)](05-dsa-systems-mastery/11-dsu-network-partition-detection/) — Split-brain & network partition detection
-- [ ] [**Day 12:** System Algorithmic Engines (LRU/LFU & Consistent Hash)](05-dsa-systems-mastery/12-system-algorithmic-engines/) — LRU/LFU cache, Consistent Hash ring
-- [ ] [**Day 13:** Probabilistic Data Structures (Cache Guards)](05-dsa-systems-mastery/13-probabilistic-cache-guards/) — Bloom filters & Count-Min Sketch cache penetration guards
-- [ ] [**Day 14:** Lock-Free Ring Buffers (Disruptor Mechanics)](05-dsa-systems-mastery/14-lock-free-ring-buffer/) — Power-of-two bitmasking, sequence barriers & false-sharing avoidance
-- [ ] [**Day 15:** Storage Engine Indexing (LSM-Tree vs. B-Tree)](05-dsa-systems-mastery/15-storage-engine-indexing/) — LSM-Tree leveled compaction vs. B-Tree write/read amplification
+- [x] [**Day 06:** Binary Search (Keyset Partitions)](05-dsa-systems-mastery/06-binary-search-keyset-partitions/) — Keyset seek & boundary range partition lookups
+- [x] [**Day 07:** Trees & Prefix Tries (Gateway Routing)](05-dsa-systems-mastery/07-prefix-trie-gateway-routing/) — API Gateway route prefix matching
+- [x] [**Day 08:** Heaps & Priority Queues (K-Way Log Merge)](05-dsa-systems-mastery/08-heaps-kway-merge-topk/) — Distributed K-way log merge & Top-K telemetry
+- [x] [**Day 09:** Graphs & Topological Sort (DAG Orchestration)](05-dsa-systems-mastery/09-topological-sort-dag-orchestration/) — Service boot & Saga rollback dependency DAGs
+- [x] [**Day 10:** DP & State Machines (Token Lifecycle)](05-dsa-systems-mastery/10-dp-state-machines-token-lifecycle/) — Token replenishment & transaction state models
+- [x] [**Day 11:** Disjoint Set Union (Network Partitions)](05-dsa-systems-mastery/11-dsu-network-partition-detection/) — Split-brain & network partition detection
+- [x] [**Day 12:** System Algorithmic Engines (LRU/LFU & Consistent Hash)](05-dsa-systems-mastery/12-system-algorithmic-engines/) — LRU/LFU cache, Consistent Hash ring
+- [x] [**Day 13:** Probabilistic Data Structures (Cache Guards)](05-dsa-systems-mastery/13-probabilistic-cache-guards/) — Bloom filters & Count-Min Sketch cache penetration guards
+- [x] [**Day 14:** Lock-Free Ring Buffers (Disruptor Mechanics)](05-dsa-systems-mastery/14-lock-free-ring-buffer/) — Power-of-two bitmasking, sequence barriers & false-sharing avoidance
+- [x] [**Day 15:** Storage Engine Indexing (LSM-Tree vs. B-Tree)](05-dsa-systems-mastery/15-storage-engine-indexing/) — LSM-Tree leveled compaction vs. B-Tree write/read amplification
 
 ---
 
