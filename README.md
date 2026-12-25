@@ -76,7 +76,7 @@ Maintained by: **Arivumani A** ([`@ArivuBuilds (X)`](https://x.com/ArivuBuilds) 
 
 ---
 
-## Module 05 :: DSA & Low-Level Systems Mastery (2/15 Completed)
+## Module 05 :: DSA & Low-Level Systems Mastery (15/15 Completed)
 
 - [x] [**Day 01:** Arrays & Two Pointers (Log Compaction)](05-dsa-systems-mastery/01-arrays-two-pointers-log-compaction/) — In-place log compaction & deduplication
 - [x] [**Day 02:** Two Pointers (Dynamic Throughput Buffer)](05-dsa-systems-mastery/02-two-pointers-buffer-optimization/) — Dynamic throughput buffer & container optimization
